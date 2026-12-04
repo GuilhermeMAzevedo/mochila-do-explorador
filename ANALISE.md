@@ -70,7 +70,9 @@ Como os itens não podem ser fracionados, escolher sempre o item com
 maior valor por unidade de peso não garante o ótimo. No exemplo do
 enunciado (5 itens, W = 6), o guloso leva Faca e Lanterna (3,0 de valor
 por peso), não consegue encaixar a Barraca, leva o Cantil e termina com
-peso 5 e valor 14, enquanto o ótimo é 15. Com os 7 itens e W = 15, o
+peso 5 e valor 14, enquanto o ótimo é 16 (Lanterna + Barraca, peso 6;
+o enunciado marca 15, mas uma busca por todas as combinações confirma
+16). Com os 7 itens e W = 15, o
 guloso chega a 35 em vez de 37: ele leva o Cobertor e fica sem espaço
 para a Corda. É preciso considerar as combinações, e a programação
 dinâmica faz isso sem repetir trabalho.
